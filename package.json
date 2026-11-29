@@ -30,7 +30,7 @@
   "dependencies": {
     "@kintone/rest-api-client": "7.0.1",
     "dayjs": "1.11.23",
-    "i18next": "27.2.3",
+    "i18next": "27.2.4",
     "kintone-ui-component": "1.26.0"
   },
   "devDependencies": {
