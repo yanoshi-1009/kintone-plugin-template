@@ -37,7 +37,7 @@
     "@cybozu/eslint-config": "26.2.0",
     "@kintone/cli": "1.22.6",
     "@kintone/dts-gen": "10.0.0",
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
     "esbuild": "0.28.2",
     "eslint": "10.15.0",
