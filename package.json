@@ -34,7 +34,7 @@
     "kintone-ui-component": "1.26.0"
   },
   "devDependencies": {
-    "@cybozu/eslint-config": "26.2.0",
+    "@cybozu/eslint-config": "26.3.0",
     "@kintone/cli": "1.22.6",
     "@kintone/dts-gen": "10.0.0",
     "@types/node": "26.6.11",
