@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@cybozu/eslint-config": "26.3.0",
-    "@kintone/cli": "1.22.6",
+    "@kintone/cli": "1.22.7",
     "@kintone/dts-gen": "10.0.0",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",
