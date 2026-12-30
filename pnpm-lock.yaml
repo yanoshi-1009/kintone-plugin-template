@@ -195,8 +195,8 @@ importers:
         specifier: 27.2.16
         version: 27.2.16(@typescript/typescript6@6.0.2)
       kintone-ui-component:
-        specifier: 1.26.0
-        version: 1.26.0
+        specifier: 1.26.1
+        version: 1.26.1
     devDependencies:
       '@cybozu/eslint-config':
         specifier: 26.3.0
@@ -2022,9 +2022,9 @@ packages:
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
-  kintone-ui-component@1.26.0:
-    resolution: {integrity: sha512-cbGBhDHauarGFzZiaIiwO40s5uUn6KeuyWcvk5u/nHFgNc84r/hGz4dJXklYdpdi5w6mHZas/ExjelXMtuumgg==}
-    engines: {node: '>=24.18.0'}
+  kintone-ui-component@1.26.1:
+    resolution: {integrity: sha512-/4bBl7dq0zvSZuFshuVIj9H4i2ljaMclexBxKS/zda+FlxxqSQj6Z9WzzU7CZCFNicuXblLobacX2vc7mIphxg==}
+    engines: {node: '>=24.24.0', pnpm: '>=12.28.0'}
 
   language-subtag-registry@0.3.23:
     resolution: {integrity: sha512-0K65Lea881pHotoGEa5gDlMxt3pctLi2RplBb7Ezh4rRdLEOtgi7n4EwK9lamnUCkKBqaeKRVebTq6BAxSkpXQ==}
@@ -4755,7 +4755,7 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  kintone-ui-component@1.26.0:
+  kintone-ui-component@1.26.1:
     dependencies:
       core-js: 3.51.0
       lit: 3.3.3
