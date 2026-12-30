@@ -31,7 +31,7 @@
     "@kintone/rest-api-client": "7.0.1",
     "dayjs": "1.11.23",
     "i18next": "27.2.16",
-    "kintone-ui-component": "1.26.0"
+    "kintone-ui-component": "1.26.1"
   },
   "devDependencies": {
     "@cybozu/eslint-config": "26.3.0",
