@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@kintone/rest-api-client':
-        specifier: 7.0.1
-        version: 7.0.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 7.0.2
+        version: 7.0.2(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       dayjs:
         specifier: 1.11.23
         version: 1.11.23
@@ -781,8 +781,8 @@ packages:
     resolution: {integrity: sha512-iu9VO53Pu+zgY7AM2sUD1MfosIARL5PREpVWqcoVlDt2HjkqvyVZQVEDa/OHp2ol7xpR+dj5C1janD87KhbKuQ==}
     engines: {node: '>=20'}
 
-  '@kintone/rest-api-client@7.0.1':
-    resolution: {integrity: sha512-ncjt950qisIQy8hdbg0iy3mHcQJ4HQue0hf1ysnHGwIIhMVN7F86pX7VCLcAB4qzY4isecGcqZhP8oPfoUFZ4w==}
+  '@kintone/rest-api-client@7.0.2':
+    resolution: {integrity: sha512-3K2AmXWd5eUst4STX/MP+GL+OcwofVMixCC0JpdYzCjrTvcPg4XlbEbImtI3UVZQ5brQ83kcB75D27HgaNDkvw==}
     engines: {node: '>=22'}
 
   '@lit-labs/ssr-dom-shim@1.6.0':
@@ -3312,9 +3312,9 @@ snapshots:
       - debug
       - supports-color
 
-  '@kintone/rest-api-client@7.0.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@kintone/rest-api-client@7.0.2(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      axios: 1.20.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      axios: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       form-data: 4.0.6
       js-base64: 3.9.5
       mime: 3.0.0
